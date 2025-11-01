@@ -7,7 +7,7 @@
     "icon": "./assets/images/StickyIcon.png",
     "scheme": "myapp",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
+    "newArchEnabled": false,
     "splash": {
       "image": "./assets/images/StickyIcon.png",
       "resizeMode": "contain",
@@ -15,7 +15,10 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "app.rork.lock-screen-sticky-notes-770xfeto"
+      "bundleIdentifier": "app.rork.lock-screen-sticky-notes-770xfeto",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -33,10 +36,19 @@
         {
           "origin": "https://rork.com/"
         }
-      ]
+      ],
+      "./plugins/with-disable-folly-coroutines.js"
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": "https://rork.com/"
+      },
+      "eas": {
+        "projectId": "5f766223-db63-4fa7-a76d-fcab1a7e13e5"
+      }
     }
   }
 }
